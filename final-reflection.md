@@ -169,14 +169,5 @@ I must break a problem into steps, define the information correctly, establish t
 
 Only then can I expect the computer to perform the task correctly.
 
-## Conclusion
-
-This mission has taught me that programming is not simply about writing commands or learning a programming language.
-
-It begins with understanding a problem, breaking it into logical steps, representing information appropriately and defining instructions that can be executed.
-
-The computer does not need to understand the world as I do. It needs well-defined representations and instructions that enable it to perform the task.
-
-Ultimately, the responsibility of designing a correct system begins with the human who defines what the computer should do.
 
 **The clearer my thinking, the clearer my instructions. And the clearer my instructions, the more reliably the computer can perform the task.**

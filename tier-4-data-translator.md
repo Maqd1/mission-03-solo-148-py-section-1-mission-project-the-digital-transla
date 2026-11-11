@@ -254,12 +254,3 @@ When information is presented to a user, the computer's software interprets the 
 
 Binary therefore provides the foundation for representing information inside digital computers.
 
-## 6. Conclusion
-
-The Data Translator exercise demonstrates that information from the real world must be represented using appropriate data types before a computer can process it effectively.
-
-A customer's name is represented as a string, age as an integer, account balance as a float in this basic exercise, and account status as a Boolean.
-
-Choosing the correct data type helps a program interpret information appropriately, perform accurate calculations and make consistent decisions.
-
-Ultimately, computers work with encoded representations of information rather than directly understanding the real-world meaning behind that information.

@@ -380,16 +380,6 @@ Each situation requires a defined response.
 
 An algorithm must therefore describe not only what happens when everything works correctly, but also what happens when something fails.
 
-## 7. Conclusion
 
-This exercise demonstrates that an algorithm is a structured sequence of instructions used to solve a problem.
-
-The ATM withdrawal process is not simply:
-
-Insert Card → Enter PIN → Enter Amount → Collect Cash.
-
-It involves validation, comparisons, conditions, repetition, security checks, transaction processing and error handling.
-
-By breaking the problem into smaller steps and defining what should happen at each stage, we make it possible to translate the algorithm into a working computer program.
 
 **Objective achieved:** I have demonstrated how to think through a real-world problem, organise its solution into an ordered algorithm, and account for both successful and unsuccessful outcomes.

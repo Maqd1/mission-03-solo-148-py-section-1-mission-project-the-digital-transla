@@ -409,18 +409,6 @@ OUTPUT
       +------ Payment not confirmed
 ```
 
-### Explanation in One Sentence
 
 Customer input goes to the website, which sends the information to the backend. The backend follows instructions to validate the order, check stock, calculate the total amount and verify payment. The system then stores the relevant information in a database and returns the appropriate result to the customer.
 
-## 9. Conclusion
-
-An online store demonstrates how different computer concepts work together to solve a real-world problem.
-
-The customer provides input, the application receives it, the program follows instructions, processing takes place, relevant information is stored and an output is produced.
-
-Each stage depends on the others.
-
-Without input, the program has no customer request to process. Without instructions, the program has no defined steps to follow. Without processing, the system cannot validate or calculate the order. Without stored data, the store may not be able to retrieve the order later. Without output, the customer may not know whether the transaction succeeded.
-
-This demonstrates that a computer system is not simply a collection of unrelated operations. It is a coordinated process in which information is represented, processed and transformed into useful results.

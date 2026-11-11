@@ -302,18 +302,5 @@ I established conditions that must be satisfied before the assistant can report 
 
 These include the correct food quantities, proper preparation, serving location and safe shutdown of the cooking equipment.
 
-## Conclusion
-
-A computer cannot reliably interpret an incomplete human instruction by relying on experience or assumptions.
-
-It requires explicit information about the desired outcome, the data involved, the resources available and the sequence of operations to perform.
-
-Therefore, the instruction:
-
-**"Make me breakfast."**
-
-must be translated into a clear, ordered and sufficiently detailed set of instructions before a computer can execute it reliably.
-
-The central lesson is that computers follow instructions, but the responsibility for defining those instructions belongs to the person designing the system.
 
 **Objective achieved:** Demonstrate why computers require precise, explicit instructions.

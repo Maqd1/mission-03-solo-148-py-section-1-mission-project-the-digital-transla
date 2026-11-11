@@ -308,14 +308,6 @@ This exercise introduces several important programming concepts.
 | Output | Displaying the equation and result | Communicates the processing result. |
 | Loop | Asking whether the user wants another calculation | Allows the calculator to repeat its process. |
 
-## 9. Conclusion
 
-This exercise demonstrates how a computer receives information, processes it according to instructions and produces an output.
-
-The calculator does not simply receive two numbers and automatically know what to do. It needs a selected operation and clear instructions explaining how to process the supplied values.
-
-It must also validate inputs and handle exceptional situations, such as division by zero and unsupported operations.
-
-A particularly important lesson is that zero is not always an invalid input. Its validity depends on the operation being performed.
 
 **Objective achieved:** I have demonstrated how the Input → Processing → Output model works and how validation, conditional logic and error handling help a computer process information correctly.
