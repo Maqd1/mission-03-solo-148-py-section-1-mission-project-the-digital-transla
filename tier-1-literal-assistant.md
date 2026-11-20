@@ -178,22 +178,7 @@ The assistant must prepare the food, serve it on a tray and place it on the dini
 10. Carefully carry the tray to the dining table.
 11. Place the tray securely on the dining table.
 
-### STEP 7: Clean Up and Confirm Completion## 2. Ingredients and Their Locations
-
-| Ingredient | Quantity | Location |
-|---|---|---|
-| Akamu powder | 4 tablespoons | Plastic container on the top shelf of the kitchen cupboard |
-| Cold water | 200ml for mixing | Kitchen tap |
-| Water for boiling | 500ml | Kitchen tap |
-| Peeled beans | 2 cups | Already peeled and soaked in a covered bowl in the refrigerator |
-| Fresh pepper | 2 pieces | Refrigerator vegetable drawer |
-| Onion | 1 medium-sized | Refrigerator vegetable drawer |
-| Salt | 1/2 teaspoon | Small container beside the sugar |
-| Seasoning cube | 1 cube | Kitchen cupboard |
-| Cooking oil | 500ml | Bottle under the kitchen sink |
-| Sugar | 1 tablespoon | Small container beside the akamu |
-| Milk | 1 tablespoon | Refrigerator, middle shelf |
-
+### STEP 7: Clean Up and Confirm Completion
 
 1. Return unused ingredients to their appropriate storage locations.
 2. Ensure that the gas cooker is completely switched off.
