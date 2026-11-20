@@ -292,22 +292,3 @@ For an invalid division:
 | Input | User supplies two numbers and an operation. | 20, 0, Division |
 | Processing | Computer checks whether the second number is zero and stops before calculating. | Division by zero detected |
 | Output | Computer displays an appropriate error message. | Cannot divide by zero. |
-
-## 8. Programming Concepts Demonstrated
-
-This exercise introduces several important programming concepts.
-
-| Concept | Example from the calculator | Explanation |
-|---|---|---|
-| Input | First number, second number and operation | Information supplied by the user. |
-| Variables | `first_number`, `second_number`, `operation` | Store information for processing. |
-| Data validation | Checking whether inputs are valid numbers | Prevents invalid data from being processed. |
-| Conditional statements | `IF operation == "Addition"` | Allows the computer to make decisions. |
-| Arithmetic operators | `+`, `-`, `*`, `/` | Perform mathematical calculations. |
-| Error handling | Checking for division by zero | Prevents invalid operations from being executed. |
-| Output | Displaying the equation and result | Communicates the processing result. |
-| Loop | Asking whether the user wants another calculation | Allows the calculator to repeat its process. |
-
-
-
-**Objective achieved:** I have demonstrated how the Input → Processing → Output model works and how validation, conditional logic and error handling help a computer process information correctly.
